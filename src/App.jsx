@@ -54,6 +54,118 @@ const AIRCRAFT = [
     image: "",
   },
   {
+    id: "a220-300",
+    name: "Airbus A220-300",
+    manufacturer: "Airbus",
+    category: "civil",
+    role: "airliner_regional",
+    firstFlight: 2015,
+    status: "En service",
+    description:
+      "Avion régional de nouvelle génération, silencieux et efficace, apprécié pour son confort cabine sur les liaisons court/moyen-courrier.",
+    capacity: { typical: 130, max: 160 },
+    range_km: 6110,
+    cruise_kmh: 829,
+    ceiling_m: 12500,
+    mtow_t: 70.9,
+    engines: "2 turboréacteurs",
+    tech: ["Cabine large", "Réduction bruit", "Efficacité carburant"],
+    price_musd: 95,
+    quality: {
+      reliability: 8.2,
+      comfort: 8.1,
+      efficiency: 8.9,
+      technology: 8.4,
+      support: 8.0,
+    },
+    tags: ["Régional", "Court/Moyen-courrier"],
+    image: "",
+  },
+  {
+    id: "e195-e2",
+    name: "Embraer E195-E2",
+    manufacturer: "Embraer",
+    category: "civil",
+    role: "airliner_regional",
+    firstFlight: 2017,
+    status: "En service",
+    description:
+      "Jet régional optimisé pour les coûts d’exploitation, avec avionique moderne et confort amélioré en cabine.",
+    capacity: { typical: 132, max: 146 },
+    range_km: 4816,
+    cruise_kmh: 829,
+    ceiling_m: 12500,
+    mtow_t: 61.5,
+    engines: "2 turboréacteurs",
+    tech: ["Avionique avancée", "Réduction consommation", "Maintenance simplifiée"],
+    price_musd: 60,
+    quality: {
+      reliability: 8.1,
+      comfort: 7.8,
+      efficiency: 8.7,
+      technology: 8.1,
+      support: 7.9,
+    },
+    tags: ["Régional", "Court/Moyen-courrier"],
+    image: "",
+  },
+  {
+    id: "atr-72-600",
+    name: "ATR 72-600",
+    manufacturer: "ATR",
+    category: "civil",
+    role: "regional_turboprop",
+    firstFlight: 2009,
+    status: "En service",
+    description:
+      "Turbopropulseur régional réputé pour son efficacité sur les courtes distances et ses coûts d’exploitation contenus.",
+    capacity: { typical: 70, max: 78 },
+    range_km: 1528,
+    cruise_kmh: 510,
+    ceiling_m: 7620,
+    mtow_t: 23,
+    engines: "2 turbopropulseurs",
+    tech: ["Consommation réduite", "Avionique moderne", "Opérations régionales"],
+    price_musd: 26,
+    quality: {
+      reliability: 8.0,
+      comfort: 6.8,
+      efficiency: 8.4,
+      technology: 7.2,
+      support: 7.6,
+    },
+    tags: ["Régional", "Turboprop"],
+    image: "",
+  },
+  {
+    id: "dash-8-q400",
+    name: "De Havilland Dash 8 Q400",
+    manufacturer: "De Havilland Canada",
+    category: "civil",
+    role: "regional_turboprop",
+    firstFlight: 1998,
+    status: "En service",
+    description:
+      "Turbopropulseur rapide pour liaisons régionales, offrant un compromis entre vitesse et coût d’exploitation.",
+    capacity: { typical: 78, max: 90 },
+    range_km: 2540,
+    cruise_kmh: 667,
+    ceiling_m: 8230,
+    mtow_t: 29.3,
+    engines: "2 turbopropulseurs",
+    tech: ["Vitesse élevée", "Confort amélioré", "Performances courtes pistes"],
+    price_musd: 32,
+    quality: {
+      reliability: 7.8,
+      comfort: 6.9,
+      efficiency: 8.0,
+      technology: 7.1,
+      support: 7.4,
+    },
+    tags: ["Régional", "Turboprop"],
+    image: "",
+  },
+  {
     id: "b737max8",
     name: "Boeing 737 MAX 8",
     manufacturer: "Boeing",
@@ -194,6 +306,34 @@ const AIRCRAFT = [
     image: "",
   },
   {
+    id: "typhoon",
+    name: "Eurofighter Typhoon",
+    manufacturer: "Eurofighter",
+    category: "military",
+    role: "fighter_multirole",
+    firstFlight: 1994,
+    status: "En service",
+    description:
+      "Chasseur multirôle européen orienté supériorité aérienne, modernisé pour des missions air-sol et des capteurs avancés.",
+    capacity: { crew: 1 },
+    range_km: 2900,
+    cruise_kmh: 1100,
+    ceiling_m: 16750,
+    mtow_t: 23.5,
+    engines: "2 turboréacteurs",
+    tech: ["Radar AESA (selon version)", "Maniabilité élevée", "Supercroisière"],
+    price_musd: 125,
+    quality: {
+      reliability: 7.9,
+      comfort: 6.1,
+      efficiency: 6.7,
+      technology: 8.9,
+      support: 7.5,
+    },
+    tags: ["Chasseur", "Multirôle"],
+    image: "",
+  },
+  {
     id: "concorde",
     name: "Concorde",
     manufacturer: "Aérospatiale / BAC",
@@ -221,6 +361,34 @@ const AIRCRAFT = [
     tags: ["Supersonique", "Historique"],
     image: "",
   },
+  {
+    id: "tu-144",
+    name: "Tupolev Tu-144",
+    manufacturer: "Tupolev",
+    category: "historic",
+    role: "supersonic_transport",
+    firstFlight: 1968,
+    status: "Retiré",
+    description:
+      "Avion supersonique soviétique, pionnier historique avec des performances élevées mais des contraintes opérationnelles fortes.",
+    capacity: { typical: 110, max: 140 },
+    range_km: 6500,
+    cruise_kmh: 2150,
+    ceiling_m: 16000,
+    mtow_t: 207,
+    engines: "4 turboréacteurs",
+    tech: ["Supersonique civil", "Aile delta", "Innovation historique"],
+    price_musd: 200,
+    quality: {
+      reliability: 5.8,
+      comfort: 6.0,
+      efficiency: 2.8,
+      technology: 9.0,
+      support: 2.5,
+    },
+    tags: ["Supersonique", "Historique"],
+    image: "",
+  },
 ];
 
 const CATEGORIES = [
@@ -232,6 +400,8 @@ const CATEGORIES = [
 const ROLE_LABELS = {
   airliner_narrowbody: "Avion de ligne – monocouloir",
   airliner_widebody: "Avion de ligne – gros-porteur",
+  airliner_regional: "Avion régional – jet",
+  regional_turboprop: "Avion régional – turbopropulseur",
   fighter_multirole: "Chasseur – multirôle",
   supersonic_transport: "Transport supersonique",
 };
@@ -364,6 +534,21 @@ export default function App() {
   const comparableForA = useMemo(() => pickComparableList(a, AIRCRAFT), [a]);
   const aScore = a ? scoreValueForMoney(a, weights) : null;
   const bScore = b ? scoreValueForMoney(b, weights) : null;
+  const winnerId =
+    a && b && comparableTo(a, b) && aScore && bScore
+      ? aScore.valueScore === bScore.valueScore
+        ? null
+        : aScore.valueScore > bScore.valueScore
+          ? a.id
+          : b.id
+      : null;
+
+  const topValue = useMemo(() => {
+    return AIRCRAFT.filter((x) => x.category === category)
+      .map((x) => ({ ...x, score: scoreValueForMoney(x, weights) }))
+      .sort((x, y) => y.score.valueScore - x.score.valueScore)
+      .slice(0, 3);
+  }, [category, weights]);
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-white">
@@ -378,7 +563,7 @@ export default function App() {
           rolesInCategory={rolesInCategory}
         />
 
-        <section className="mt-10">
+        <section className="mt-10" id="comparateur">
           <div className="flex items-end justify-between gap-4 flex-wrap">
             <div>
               <h2 className="text-2xl font-semibold">Comparateur</h2>
@@ -435,8 +620,20 @@ export default function App() {
             )}
 
             <div className="mt-4 grid lg:grid-cols-2 gap-4">
-              {a && <AircraftCard aircraft={a} score={aScore} />}
-              {b && <AircraftCard aircraft={b} score={bScore} />}
+              {a && (
+                <AircraftCard
+                  aircraft={a}
+                  score={aScore}
+                  isWinner={winnerId === a.id}
+                />
+              )}
+              {b && (
+                <AircraftCard
+                  aircraft={b}
+                  score={bScore}
+                  isWinner={winnerId === b.id}
+                />
+              )}
             </div>
 
             {a && b && comparableTo(a, b) && (
@@ -513,6 +710,42 @@ export default function App() {
         </section>
 
         <section className="mt-10">
+          <div className="rounded-2xl bg-white/5 border border-white/10 p-4">
+            <div className="flex items-center justify-between gap-3 flex-wrap">
+              <div>
+                <h3 className="text-lg font-semibold">Meilleur rapport qualité/prix</h3>
+                <p className="text-white/70 text-sm">
+                  Top 3 dans la catégorie actuelle, calculé avec les pondérations
+                  sélectionnées.
+                </p>
+              </div>
+              <div className="text-xs text-white/60">Catégorie: {CATEGORIES.find((c) => c.id === category)?.label}</div>
+            </div>
+            <div className="mt-4 grid md:grid-cols-3 gap-3">
+              {topValue.map((x) => (
+                <div key={x.id} className="rounded-2xl bg-black/30 border border-white/10 p-4">
+                  <div className="flex items-start justify-between gap-2">
+                    <div>
+                      <div className="font-semibold">{x.name}</div>
+                      <div className="text-xs text-white/60">{x.manufacturer}</div>
+                    </div>
+                    <div className="text-right">
+                      <div className="text-xs text-white/60">Score</div>
+                      <div className="text-xl font-bold">{Math.round(x.score.valueScore)}</div>
+                    </div>
+                  </div>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    <Pill>{ROLE_LABELS[x.role] || x.role}</Pill>
+                    <Pill>{x.status}</Pill>
+                  </div>
+                  <div className="mt-3 text-sm text-white/70">{x.description}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="mt-10" id="catalogue">
           <div className="flex items-end justify-between flex-wrap gap-4">
             <div>
               <h2 className="text-2xl font-semibold">Catalogue</h2>
@@ -601,11 +834,12 @@ function Hero({ category, setCategory, search, setSearch, rolesInCategory }) {
     <section className="pt-10">
       <div className="rounded-3xl bg-gradient-to-r from-slate-900/60 to-sky-900/30 border border-white/10 p-6 md:p-10">
         <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-          Comparez des aéronefs comparables
+          Comparez des aéronefs comparables, pas des extrêmes
         </h1>
         <p className="mt-3 text-white/70 max-w-2xl">
-          Fiches claires, specs essentielles, et un indicateur de “rapport qualité/prix”
-          basé sur des pondérations (à adapter selon tes sources).
+          Fiches claires, capacités, coûts indicatifs et un score “rapport qualité/prix”
+          personnalisable. Le comparateur bloque automatiquement les comparaisons
+          incohérentes (ex: A320 vs Rafale).
         </p>
 
         <div className="mt-6 grid md:grid-cols-[240px_1fr] gap-3">
@@ -648,10 +882,17 @@ function Hero({ category, setCategory, search, setSearch, rolesInCategory }) {
   );
 }
 
-function AircraftCard({ aircraft, score }) {
+function AircraftCard({ aircraft, score, isWinner }) {
   const { qualityScore, valueScore } = score || { qualityScore: 0, valueScore: 0 };
   return (
-    <div className="rounded-2xl bg-white/5 border border-white/10 p-4">
+    <div
+      className={
+        "rounded-2xl border p-4 " +
+        (isWinner
+          ? "bg-emerald-500/10 border-emerald-400/40"
+          : "bg-white/5 border-white/10")
+      }
+    >
       <div className="flex items-start justify-between gap-3">
         <div>
           <div className="text-xl font-semibold">{aircraft.name}</div>
@@ -660,6 +901,7 @@ function AircraftCard({ aircraft, score }) {
             <Pill>{ROLE_LABELS[aircraft.role] || aircraft.role}</Pill>
             <Pill>{aircraft.status}</Pill>
             <Pill>Premier vol: {aircraft.firstFlight}</Pill>
+            {isWinner && <Pill>Meilleur rapport qualité/prix</Pill>}
           </div>
         </div>
         <div className="text-right">
@@ -806,12 +1048,35 @@ function WinnerPanel({ a, b, aScore, bScore }) {
 
 function Footer() {
   return (
-    <footer className="border-t border-white/10">
+    <footer className="border-t border-white/10" id="contact">
       <div className="mx-auto max-w-6xl px-4 py-10 text-sm text-white/60">
         <div className="flex items-center justify-between flex-wrap gap-3">
           <div>© {new Date().getFullYear()} SkyMate — Prototype</div>
           <div className="text-white/50">
             Astuce: branche une base de données + sources, et normalise les prix.
+          </div>
+        </div>
+        <div className="mt-4 grid md:grid-cols-3 gap-3 text-xs text-white/60">
+          <div className="rounded-xl bg-black/20 border border-white/10 p-3">
+            <div className="text-white/80 font-semibold">Contact</div>
+            <p className="mt-2">
+              Propose des datasets, des sources ou une intégration API.
+              <span className="text-white/80"> contact@skymate.fr</span>
+            </p>
+          </div>
+          <div className="rounded-xl bg-black/20 border border-white/10 p-3">
+            <div className="text-white/80 font-semibold">Transparence</div>
+            <p className="mt-2">
+              Les prix et scores sont indicatifs. Compare toujours des modèles
+              comparables et vérifie les spécifications.
+            </p>
+          </div>
+          <div className="rounded-xl bg-black/20 border border-white/10 p-3">
+            <div className="text-white/80 font-semibold">Méthodo</div>
+            <p className="mt-2">
+              Pondérations ajustables + fiche descriptive pour contextualiser la
+              comparaison.
+            </p>
           </div>
         </div>
       </div>
